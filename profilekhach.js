@@ -406,8 +406,8 @@ if (ua.includes("Locket")) {
             {
                 section: "🎨 Decorative by NGHIA",
                 items: [
-                    { overlay_id: "caption:q1", source: "remote", caption: { background: { colors: ["#F4BFD3", "#F9D9CF", "#DCCDF5"] }, max_lines: 1, text: "Louis Trần 🎀", text_color: "#FFFFFF", type: "static_content" } },
-                     { overlay_id: "caption:q0", source: "remote", caption: { background: { colors: ["#F4BFD3", "#F9D9CF", "#DCCDF5"] }, max_lines: 1, text: "Louis Trần 💗", text_color: "#FFFFFF", type: "static_content" } },
+                    { overlay_id: "caption:q1", source: "remote", caption: { background: { colors: ["#F4BFD3", "#F9D9CF", "#DCCDF5"] }, max_lines: 1, text: "NHU Y 🎀", text_color: "#FFFFFF", type: "static_content" } },
+                     { overlay_id: "caption:q0", source: "remote", caption: { background: { colors: ["#F4BFD3", "#F9D9CF", "#DCCDF5"] }, max_lines: 1, text: "NHU Y 💗", text_color: "#FFFFFF", type: "static_content" } },
                     { overlay_id: "caption:du_an_ma", source: "remote", caption: { background: { colors: ["#263238", "#455A64"] }, icon: { data: "👻", type: "emoji" }, max_lines: 1, text: "dự án ma", text_color: "#FFFFFFE6", type: "static_content" } }
                 ]
             },
